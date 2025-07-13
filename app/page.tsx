@@ -187,15 +187,14 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button
                   size="lg"
-                  className="healthcare-gradient text-white hover:opacity-90"
+                  className="bg-[#f3f4f6] text-slate-800 hover:bg-[#e5e7eb] hover:text-slate-900 border border-slate-200"
                 >
                   <Calendar className="h-5 w-5 mr-2" />
                   Book Consultation
                 </Button>
                 <Button
                   size="lg"
-                  variant="outline"
-                  className="border-blue-200 text-blue-600 hover:bg-blue-50"
+                  className="bg-blue-600 text-white hover:bg-blue-700"
                 >
                   <Phone className="h-5 w-5 mr-2" />
                   Call: 6393840514
@@ -266,9 +265,24 @@ export default function Home() {
                     </div>
 
                     <div className="flex space-x-2">
-                      <Badge variant="secondary">USI Member</Badge>
-                      <Badge variant="secondary">AUA Member</Badge>
-                      <Badge variant="secondary">EAU Member</Badge>
+                      <Badge
+                        variant="secondary"
+                        className="bg-blue-100 text-blue-800 hover:bg-blue-200"
+                      >
+                        USI Member
+                      </Badge>
+                      <Badge
+                        variant="secondary"
+                        className="bg-blue-100 text-blue-800 hover:bg-blue-200"
+                      >
+                        AUA Member
+                      </Badge>
+                      <Badge
+                        variant="secondary"
+                        className="bg-blue-100 text-blue-800 hover:bg-blue-200"
+                      >
+                        EAU Member
+                      </Badge>
                     </div>
                   </div>
                 </div>
@@ -1024,7 +1038,7 @@ export default function Home() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="w-full border-blue-200 text-blue-600 hover:bg-blue-50"
+                  className="w-full bg-blue-600 text-white hover:bg-blue-700"
                 >
                   <Phone className="h-5 w-5 mr-2" />
                   Call Now: 6393840514
